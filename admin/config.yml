@@ -1,0 +1,57 @@
+backend:
+  name: github
+  repo: diemmeservice22/dmservice-site
+  branch: main
+  base_url: https://dmservice.pages.dev
+  auth_endpoint: api/auth
+
+media_folder: assets
+public_folder: /assets
+
+locale: it
+publish_mode: simple
+
+collections:
+  - name: sito
+    label: Contenuti del sito
+    files:
+      - name: contenuti
+        label: Testi, servizi e foto
+        file: content/site.json
+        format: json
+        fields:
+          - { label: Nome attività, name: nome, widget: string }
+          - { label: Logo, name: logo, widget: image }
+          - { label: Telefono (come si legge), name: telefono, widget: string }
+          - { label: Telefono (formato internazionale), name: telefonoLink, widget: string, hint: "Esempio: +393271203615" }
+          - { label: Email, name: email, widget: string }
+          - { label: Località, name: localita, widget: string }
+          - { label: Pagina Facebook, name: facebook, widget: string }
+          - { label: Titolo principale, name: heroTitolo, widget: string }
+          - { label: Testo di benvenuto, name: heroTesto, widget: text }
+          - { label: Foto principale, name: heroFoto, widget: image }
+          - { label: Scritta scorrevole, name: fascia, widget: string }
+          - { label: Titolo sezione servizi, name: serviziTitolo, widget: string }
+          - { label: Sottotitolo sezione servizi, name: serviziSottotitolo, widget: string }
+          - { label: Titolo sezione lavori, name: lavoriTitolo, widget: string }
+          - label: Servizi
+            name: servizi
+            widget: list
+            summary: "{{titolo}}"
+            fields:
+              - { label: Titolo, name: titolo, widget: string }
+              - { label: Sottotitolo, name: sottotitolo, widget: string }
+              - { label: Testo breve (scheda), name: testoBreve, widget: text }
+              - { label: Descrizione completa (Scopri di più), name: descrizione, widget: text }
+              - { label: Foto del servizio, name: foto, widget: image }
+              - label: Galleria foto
+                name: galleria
+                widget: list
+                field: { label: Foto, name: foto, widget: image }
+          - label: Ultimi lavori
+            name: lavori
+            widget: list
+            summary: "{{titolo}}"
+            fields:
+              - { label: Titolo, name: titolo, widget: string }
+              - { label: Foto, name: foto, widget: image }
