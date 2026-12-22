@@ -2,7 +2,7 @@ backend:
   name: github
   repo: diemmeservice22/dmservice-site
   branch: main
-  base_url: https://dmservice.pages.dev
+  base_url: https://dmservicecr.com
   auth_endpoint: api/auth
 
 media_folder: assets
