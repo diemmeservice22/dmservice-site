@@ -17,6 +17,7 @@ admin/index.html        Pagina dell'editor Decap CMS
 admin/config.yml        Configurazione dell'editor (campi modificabili)
 functions/api/auth.js   Avvio login GitHub per l'editor
 functions/api/callback.js  Completamento login GitHub per l'editor
+functions/api/visit.js  Notifica Telegram a ogni visita al sito
 ```
 
 ## Pubblicazione su Cloudflare Pages (una volta sola)
@@ -80,3 +81,40 @@ Note pratiche:
   storto, si può tornare alla versione precedente.
 - L'aspetto della pagina (colori, impaginazione) non si cambia dall'editor:
   per quello serve modificare `index.html`.
+
+## Notifica Telegram a ogni visita (una volta sola)
+
+Quando qualcuno visita il sito, Mirko riceve un messaggio Telegram con ora,
+pagina vista, provenienza, tipo di dispositivo e zona approssimativa.
+Non vengono raccolti indirizzo IP né dati personali del visitatore, e le
+visite dei robot più evidenti vengono scartate. L'avviso parte una volta
+per sessione di navigazione, non a ogni pagina aperta.
+
+Per attivarla serve un bot Telegram gratuito:
+
+1. Su Telegram cerca **@BotFather** e avvialo.
+2. Invia il comando `/newbot` e segui le domande:
+   - nome del bot: per esempio `Visite sito DM Service`
+   - nome utente del bot: deve finire in `bot`, per esempio
+     `dmservice_visite_bot` (se è occupato, provane un altro).
+3. BotFather ti risponde con un **token** (una lunga stringa con i due
+   punti in mezzo). **Il token è una password: va inserito solo su
+   Cloudflare, mai in chat, mai in un file del sito, mai mandato a nessuno.**
+4. Cerca il tuo nuovo bot su Telegram, aprilo e premi **Avvia** (o invia
+   `/start`): senza questo passaggio il bot non può scriverti.
+5. Per ricavare il tuo **chat id**: apri nel browser l'indirizzo
+   `https://api.telegram.org/bot<TOKEN>/getUpdates` sostituendo `<TOKEN>`
+   con il token del punto 3, e cerca nella pagina `"chat":{"id":...}`:
+   quel numero è il chat id. (Anche questo indirizzo contiene il token:
+   non condividerlo.)
+6. Su Cloudflare Pages: progetto → **Settings → Environment variables**,
+   aggiungi per l'ambiente *Production*:
+   - `TELEGRAM_BOT_TOKEN` = il token del bot (come *secret*)
+   - `TELEGRAM_CHAT_ID` = il numero del punto 5
+7. Fai un nuovo deploy (Deployments → Retry deployment) perché le variabili
+   abbiano effetto, poi apri il sito da una finestra privata del telefono:
+   entro pochi secondi deve arrivarti la notifica su Telegram.
+
+Se le variabili non sono impostate, il sito funziona lo stesso e
+semplicemente non arriva nessuna notifica. Per spegnere gli avvisi basta
+rimuovere le due variabili su Cloudflare e fare un nuovo deploy.

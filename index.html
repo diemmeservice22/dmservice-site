@@ -312,5 +312,25 @@ fetch('content/site.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.
   .then(j=>{dati=j;render()})
   .catch(()=>{document.querySelector('main').insertAdjacentHTML('beforeend','<p style="padding:16px">Contenuti non caricati. Chiamaci al <a href="tel:+393271203615">327 1203615</a>.</p>')});
 </script>
+<script>
+// Avviso visita (una volta per sessione): segnala a /api/visit che qualcuno
+// sta guardando il sito, così Mirko riceve la notifica su Telegram.
+// Nessun cookie, nessun dato personale: solo pagina e provenienza.
+(function(){
+  try{
+    if(location.protocol==='file:')return;
+    if(/^(localhost|127\.|0\.0\.0\.0|\[::1\])/.test(location.hostname))return;
+    if(sessionStorage.getItem('dm-visita-segnalata'))return;
+    sessionStorage.setItem('dm-visita-segnalata','1');
+    var corpo=JSON.stringify({page:location.pathname,referrer:document.referrer||''});
+    if(navigator.sendBeacon){
+      navigator.sendBeacon('/api/visit',new Blob([corpo],{type:'application/json'}));
+    }else{
+      fetch('/api/visit',{method:'POST',body:corpo,keepalive:true,
+        headers:{'content-type':'application/json'}}).catch(function(){});
+    }
+  }catch(e){/* l'avviso non deve mai disturbare la pagina */}
+})();
+</script>
 </body>
 </html>
