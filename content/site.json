@@ -1,1 +1,75 @@
-{"email":"info@dmservicecr.com","facebook":"https://www.facebook.com/DMSERVICEdiMirko/","fascia":"Professionisti nel settore","heroFoto":"/assets/hero.jpg","heroTesto":"DM SERVICE Di Mirko D'Amico è qui per offrirti servizi di alta qualità per il tuo allevamento di vacche da latte. Siamo specializzati nell'assemblaggio e nella riparazione di attrezzature per il bestiame, garantendo un vantaggio competitivo grazie alla nostra esperienza nella riparazione anziché nella sostituzione (ove è possibile).","heroTitolo":"Benvenuti sul nostro sito","lavori":[{"foto":"/assets/lavori-cuccette.jpg","titolo":"Installazione cuccette"},{"foto":"/assets/lavori-pompa.jpg","titolo":"Riparazione pompa verticale EISELE"},{"foto":"/assets/lavori-ruspetta.jpg","titolo":"Installazione ruspetta asta rigida"}],"lavoriTitolo":"Ultimi lavori","localita":"Grontardo, Provincia di Cremona, Italy","logo":"/assets/logo.jpg","nome":"DM Service di Mirko D'Amico","servizi":[{"descrizione":"Offriamo servizi di riparazione per sistemi oleodinamici, garantendo un funzionamento ottimale con soluzioni su misura per le vostre esigenze.","foto":"/assets/servizio-oleodinamici.jpg","galleria":["/assets/oleodinamici-01.jpg","/assets/oleodinamici-02.jpg","/assets/oleodinamici-03.jpg","/assets/oleodinamici-04.jpg","/assets/oleodinamici-05.jpg","/assets/oleodinamici-06.jpg","/assets/oleodinamici-07.jpg","/assets/oleodinamici-08.jpg","/assets/oleodinamici-09.jpg","/assets/oleodinamici-10.jpg"],"sottotitolo":"Risolvi i problemi oleodinamici con noi","testoBreve":"Offriamo servizi di riparazione e manutenzione di impianti oleodinamici con competenza e precisione, assicurando che tutto funzioni in modo ottimale.","titolo":"Riparazioni Impianti oleodinamici"},{"descrizione":"Esperti nell'assemblaggio di attrezzature per allevamenti, garantiamo montaggi rapidi e precisi per aumentare l'efficienza della tua operatività.","foto":"/assets/servizio-montaggio.jpg","galleria":[],"sottotitolo":"Installazione efficiente per il tuo bestiame","testoBreve":"Il nostro team specializzato si occupa dell'assemblaggio preciso e professionale di attrezzature per il bestiame, garantendo la massima efficienza e funzionalità.","titolo":"Montaggio Attrezzature Da Allevamento"},{"descrizione":"Servizio di manutenzione periodica per sistemi di aste rigide, necessari per minimizzare i guasti e prolungare la vita dell'attrezzatura.","foto":"/assets/servizio-asta-rigida.jpg","galleria":[],"sottotitolo":"Manutenzione preventiva per una lunga durata","testoBreve":"Specializzati nella manutenzione e riparazione di scraper (ruspette) a cavo, catena e sistemi oleodinamici ad asta rigida, garantiamo soluzioni affidabili e durature per le tue esigenze.","titolo":"Manutenzione Sistemi asta rigida"},{"descrizione":"Servizio di manutenzione periodica per sistemi di pulizia a fune inox, catena e Corda Dyneema, necessari per garantire la continuità operativa e la longevità del vostro impianto.","foto":"/assets/servizio-fune-catena.jpg","galleria":[],"sottotitolo":"Manutenzione preventiva per una lunga durata","testoBreve":"Manutenzione e riparazione di impianti asporta-letame a fune inox, catena e corda Dyneema.","titolo":"Installazione e Manutenzione Impianti a Fune/Catena"}],"serviziSottotitolo":"I nostri servizi","serviziTitolo":"Servizi Offerti","telefono":"327 1203615","telefonoLink":"+393271203615"}
+{
+  "email": "info@dmservicecr.com",
+  "facebook": "https://www.facebook.com/DMSERVICEdiMirko/",
+  "fascia": "Riparazioni urgenti in allevamento",
+  "heroFoto": "/assets/hero.jpg",
+  "heroTesto": "Riparazioni rapide su attrezzature zootecniche a Cremona e dintorni. Riduciamo i tempi di fermo per evitare perdite di latte, tempo e denaro.",
+  "heroTitolo": "Impianto fermo in stalla? Interveniamo subito per ripartire.",
+  "lavori": [
+    {
+      "foto": "/assets/lavori-cuccette.jpg",
+      "titolo": "Installazione cuccette"
+    },
+    {
+      "foto": "/assets/lavori-pompa.jpg",
+      "titolo": "Riparazione pompa verticale EISELE"
+    },
+    {
+      "foto": "/assets/lavori-ruspetta.jpg",
+      "titolo": "Installazione ruspetta asta rigida"
+    }
+  ],
+  "lavoriTitolo": "Ultimi lavori",
+  "localita": "Grontardo, Provincia di Cremona, Italy",
+  "logo": "/assets/logo.jpg",
+  "nome": "DM Service di Mirko D'Amico",
+  "servizi": [
+    {
+      "descrizione": "Offriamo servizi di riparazione per sistemi oleodinamici, garantendo un funzionamento ottimale con soluzioni su misura per le vostre esigenze.",
+      "foto": "/assets/servizio-oleodinamici.jpg",
+      "galleria": [
+        "/assets/oleodinamici-01.jpg",
+        "/assets/oleodinamici-02.jpg",
+        "/assets/oleodinamici-03.jpg",
+        "/assets/oleodinamici-04.jpg",
+        "/assets/oleodinamici-05.jpg",
+        "/assets/oleodinamici-06.jpg",
+        "/assets/oleodinamici-07.jpg",
+        "/assets/oleodinamici-08.jpg",
+        "/assets/oleodinamici-09.jpg",
+        "/assets/oleodinamici-10.jpg"
+      ],
+      "sottotitolo": "Risolvi i problemi oleodinamici con noi",
+      "testoBreve": "Offriamo servizi di riparazione e manutenzione di impianti oleodinamici con competenza e precisione, assicurando che tutto funzioni in modo ottimale.",
+      "titolo": "Riparazioni Impianti oleodinamici"
+    },
+    {
+      "descrizione": "Esperti nell'assemblaggio di attrezzature per allevamenti, garantiamo montaggi rapidi e precisi per aumentare l'efficienza della tua operatività.",
+      "foto": "/assets/servizio-montaggio.jpg",
+      "galleria": [],
+      "sottotitolo": "Installazione efficiente per il tuo bestiame",
+      "testoBreve": "Il nostro team specializzato si occupa dell'assemblaggio preciso e professionale di attrezzature per il bestiame, garantendo la massima efficienza e funzionalità.",
+      "titolo": "Montaggio Attrezzature Da Allevamento"
+    },
+    {
+      "descrizione": "Servizio di manutenzione periodica per sistemi di aste rigide, necessari per minimizzare i guasti e prolungare la vita dell'attrezzatura.",
+      "foto": "/assets/servizio-asta-rigida.jpg",
+      "galleria": [],
+      "sottotitolo": "Manutenzione preventiva per una lunga durata",
+      "testoBreve": "Specializzati nella manutenzione e riparazione di scraper (ruspette) a cavo, catena e sistemi oleodinamici ad asta rigida, garantiamo soluzioni affidabili e durature per le tue esigenze.",
+      "titolo": "Manutenzione Sistemi asta rigida"
+    },
+    {
+      "descrizione": "Servizio di manutenzione periodica per sistemi di pulizia a fune inox, catena e Corda Dyneema, necessari per garantire la continuità operativa e la longevità del vostro impianto.",
+      "foto": "/assets/servizio-fune-catena.jpg",
+      "galleria": [],
+      "sottotitolo": "Manutenzione preventiva per una lunga durata",
+      "testoBreve": "Manutenzione e riparazione di impianti asporta-letame a fune inox, catena e corda Dyneema.",
+      "titolo": "Installazione e Manutenzione Impianti a Fune/Catena"
+    }
+  ],
+  "serviziSottotitolo": "I nostri servizi",
+  "serviziTitolo": "Servizi Offerti",
+  "telefono": "327 1203615",
+  "telefonoLink": "+393271203615"
+}
